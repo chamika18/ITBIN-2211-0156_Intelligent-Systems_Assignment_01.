@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.venv/
+env/
+venv/
+# Jupyter
+.ipynb_checkpoints/
+# Streamlit
+.streamlit/
+# OS
+.DS_Store
+Thumbs.db
+# Model artifacts
+model.pkl
+metrics.json
+confusion_matrix.npy
+model_compare.csv
